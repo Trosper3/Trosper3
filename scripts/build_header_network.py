@@ -1,4 +1,7 @@
-"""Build assets/header.svg's faint background network from assets/header-base.svg.
+"""Build assets/header-dark.svg and assets/header-light.svg from assets/header-base.svg.
+
+The text uses GitHub's own text colors (near-white on dark, near-black on light); the README
+shows the right file with <picture> and prefers-color-scheme. Each adds a faint background network.
 
 Nodes stay in the left and right margins, clear of the title and subtitle. A few small pulses
 travel along edges; visitors with reduced motion see only the still network.
@@ -66,9 +69,13 @@ def build(seed=11):
     @media (prefers-reduced-motion: reduce) { .net .pulses { display: none; } }
 '''
     base = (ROOT / "assets" / "header-base.svg").read_text(encoding="utf-8")
-    out = base.replace("  </style>", css + "  </style>").replace('  <text class="name"', group + '  <text class="name"', 1)
-    (ROOT / "assets" / "header.svg").write_text(out, encoding="utf-8")
-    print(f"Wrote assets/header.svg: {len(nodes)} nodes, {len(edges)} edges, {len(pulses)} pulses")
+    net = base.replace("  </style>", css + "  </style>").replace('  <text class="name"', group + '  <text class="name"', 1)
+    # GitHub's default text colors: dark theme #E6EDF3, light theme #1F2328.
+    for theme, text, pulse in (("dark", "#E6EDF3", "#58A6FF"), ("light", "#1F2328", "#0969DA")):
+        out = net.replace("fill: #7D8590; }", f"fill: {text}; }}").replace("stroke: #7D8590; stroke-width: 3", f"stroke: {text}; stroke-width: 3")
+        out = out.replace("fill: #58A6FF;", f"fill: {pulse};")
+        (ROOT / "assets" / f"header-{theme}.svg").write_text(out, encoding="utf-8")
+    print(f"Wrote assets/header-dark.svg and header-light.svg: {len(nodes)} nodes, {len(edges)} edges, {len(pulses)} pulses")
 
 if __name__ == "__main__":
     build()

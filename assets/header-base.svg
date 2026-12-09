@@ -2,8 +2,8 @@
   <title id="title">Hi, I'm Michael Trosper. Software Engineer · USMC Veteran</title>
   <style>
     /* GitHub shows README images through its image proxy, so this stays plain SVG + CSS:
-       no scripts, no web fonts, no external files. The grey is a mid-tone that reads on both
-       GitHub's light and dark themes. The header is static; the only motion on the
+       no scripts, no web fonts, no external files. This base file is grey; the build script
+       writes header-dark.svg and header-light.svg in GitHub's own text colors. The header is static; the only motion on the
        profile is the small technology strip at the bottom. */
     text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
 
