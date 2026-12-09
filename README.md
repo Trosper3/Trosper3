@@ -36,9 +36,8 @@ A secure, multi-company web application for employee scheduling paired with a se
 
 #### Applied Projects
 * **Job Search API (Python, FastAPI, httpx, Docker):** An async middleware service on the live Adzuna labor market API that computes salary statistics and extracts trending technical skills from job descriptions. CI enforces an 80% test coverage gate.
-* **Student Productivity App (Kotlin, Android):** A native Android app for managing coursework, built with a two-person team. I built the CameraX document scanner and PDF system, the ML Kit OCR pipeline that turns scanned pages into assignments, the interactive campus map, the video lecture tool with transcript search, and the home page. I also led the full refactor into a feature-based MVVM structure and added due-date notifications and a light/dark theme. The app also uses Room with Flow/LiveData, Coroutines, and Canvas LMS sync through Retrofit.
-* **OCR Database Automation (Python, C#, Microsoft Access):** Custom integration scripts that connect Optical Character Recognition (OCR) engines to Microsoft Access, automatically parsing unstructured physical form data into structured tables.
-* **WiFi Device Scanner (C#, SharpPcap):** A network monitor that scans the local network every minute and flags devices that are not on a MAC allowlist.
+* **Student Productivity App (Kotlin, Android):** A native Android app for managing coursework, built with a two-person team. I built the CameraX document scanner and PDF system, the ML Kit OCR pipeline that parses due dates and titles from scanned pages into stored assignments, the interactive campus map, the initial video lecture system, and the home page. I also led the full refactor into a feature-based MVVM structure and added due-date notifications and a light/dark theme. The app also uses Room with Flow/LiveData, Coroutines, and Canvas LMS sync through Retrofit.
+* **WiFi Device Scanner (C#, .NET):** A network monitor that reads the ARP table every minute and flags and logs devices that are not on a MAC allowlist.
 
 ---
 
@@ -68,7 +67,7 @@ Android SDK | Jetpack Compose | Room | Retrofit | CameraX | ML Kit | Coroutines/
 CMake | vcpkg | raylib | EnTT | Box2D | ENet | Dear ImGui | pybind11 | ANTLR4 | MSVC
 
 **Testing, DevOps & Security:**
-xUnit | pytest | Playwright | Catch2 | Vitest | GitHub Actions | Docker | CodeQL | clang-tidy | Linux | AWS | Wireshark | SharpPcap
+xUnit | pytest | Playwright | Catch2 | Vitest | GitHub Actions | Docker | CodeQL | clang-tidy | Linux | AWS | Wireshark
 
 ---
 
