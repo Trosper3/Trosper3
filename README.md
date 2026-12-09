@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Hi, I'm Michael Trosper. Software Engineer · Computer Science at Idaho State University · USMC Veteran">
+  <img src="assets/header.svg" width="100%" alt="Hi, I'm Michael Trosper. Software Engineer · USMC Veteran">
 </p>
 
 I build systems that turn hard computational theory into tools people can actually use, and I care about the engineering around the code just as much as the code itself: tests, CI gates, containerized deploys, and secure input handling. I'm a CS and Software Engineering double major at Idaho State University and a United States Marine Corps veteran, and I bring a disciplined, high-ownership approach to every project, from grant-funded research platforms to solo game engines.
