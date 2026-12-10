@@ -6,6 +6,10 @@
   </picture>
 </p>
 
+<p align="center">
+  <img src="assets/tech-marquee.svg" width="100%" alt="Technologies I've worked with">
+</p>
+
 I build systems that turn hard computational theory into tools people can actually use, and I care about the engineering around the code just as much as the code itself: tests, CI gates, containerized deploys, and secure input handling. I'm a CS and Software Engineering double major at Idaho State University and a United States Marine Corps veteran, and I bring a disciplined, high-ownership approach to every project, from grant-funded research platforms to my own games.
 
 * **Software Engineering Intern, Redux Research Lab:** open-source platform funded by a $300,000 U.S. Department of Education FIPSE grant
@@ -80,7 +84,3 @@ Contributor to *United War*, a total overhaul mod for Battlezone: Combat Command
 Four years as a Marine Corps Operations Chief and Administration Instructor taught me to turn high-level directives into actionable plans under pressure. Coming from military operations and data compliance, I build systems with defense in depth in mind. I treat every codebase like an operation: plan it, gate it, test it, and own it all the way through deployment.
 
 **Connect With Me:** https://www.linkedin.com/in/michael-trosper-634258237/
-
-<p align="center">
-  <img src="assets/tech-marquee.svg" width="100%" alt="Technologies I've worked with">
-</p>
