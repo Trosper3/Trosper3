@@ -6,12 +6,12 @@
   </picture>
 </p>
 
-I build systems that turn hard computational theory into tools people can actually use, and I care about the engineering around the code just as much as the code itself: tests, CI gates, containerized deploys, and secure input handling. I'm a CS and Software Engineering double major at Idaho State University and a United States Marine Corps veteran, and I bring a disciplined, high-ownership approach to every project, from grant-funded research platforms to solo game engines.
+I build systems that turn hard computational theory into tools people can actually use, and I care about the engineering around the code just as much as the code itself: tests, CI gates, containerized deploys, and secure input handling. I'm a CS and Software Engineering double major at Idaho State University and a United States Marine Corps veteran, and I bring a disciplined, high-ownership approach to every project, from grant-funded research platforms to my own games.
 
 * **Software Engineering Intern, Redux Research Lab:** open-source platform funded by a $300,000 U.S. Department of Education FIPSE grant
 * **Lead student researcher, SARE 2026:** NSF Idaho EPSCoR I-CREWS award; presented at the Idaho Conference for Undergraduate Research
 
-My work spans C# web APIs, Python services, React/Next.js frontends, native C++ game development, Android apps, and Lua/C++ game modding.
+My work spans C# web APIs, Python services, React/Next.js frontends, Godot/C# games, C++ audio plugins, Android apps, and Lua/C++ game modding.
 
 ## Featured Work
 
@@ -28,21 +28,15 @@ Lead student researcher on an NSF Idaho EPSCoR I-CREWS award (mentor: Dr. Paul B
 A research visualization lab that models agricultural water allocation as a chain of reductions: max-flow/min-cut on the pipe network, branch-and-bound farm selection with an FPTAS fallback, and NP-Hard scheduling through graph coloring, bin packing, and job-shop. Linked views re-solve every phase live when a pipe changes. The project also includes animated walkthroughs of automata, SAT, TSP, knapsack, convex hull, and more.
 * **Stack:** Python, FastAPI, Pydantic, pytest, an optional C++ solver bound with pybind11, and a React/TypeScript/Vite frontend. The pump scheduling work was ported into mainline Redux.
 
-### Unbound Stars: 3D Space Sandbox (In Development)
-A modular ship-building, research, and fleet-command game in Godot 4 with C# and .NET 10: about 115k lines with 1,535 tests. Its 3D assets come from an agent workflow (below).
-
-### Star Reach: Top-Down Space Game (In Development)
-An independent game in C++20, currently in active development. Planned features include modular ship engineering, localized hardpoint damage, a three-tier macro economy, and ten factions with distinct visual styles and behaviors.
-* **Stack:** CMake presets, vcpkg, raylib, EnTT (ECS), nlohmann/json, and Catch2 unit and integration tests.
-* **Engineering:** About 50k lines of C++ across 165 commits, with GitHub Actions running clang-format, clang-tidy, a matrix build, and custom structural checks that enforce layer boundaries and size limits.
-* **Earlier prototype:** A previous version used Box2D physics, Dear ImGui, a seeded procedural galaxy, and ENet LAN multiplayer with client-side prediction.
-
 ### Workforce Operations App
 A secure, multi-company web application for employee scheduling, paired with a security study. I'm the lead developer, and two companies have expressed interest in adopting it once it's further built out. Security is designed in from the start: every feature is specified in writing, backed by a STRIDE threat model, and tied to tests before its code is written. The backend has 2,340 tests.
 * **Built:** company, department, and team management with reporting lines and roles; schedules and shifts; time-off requests with manager approval; announcements; a signed, hash-chained audit log with verification; pattern-based attack detection; and nightly maintenance jobs.
 * **Security study:** I led the research behind the course report, published as a replication package. OWASP ASVS Level 2 audits from three attacker profiles (outsider, malicious employee, compromised admin) using ZAP, sqlmap, and Burp Suite found six issues, none in authorization or tenant isolation. A detection study measured which attacks regex-based inspection catches reliably on a held-out test set.
 * **Security design:** tenant isolation enforced at four independent layers; scoped role-based permissions that are deny-by-default and follow the reporting chain; Argon2id password hashing with server-side sessions, CSRF protection, and lockouts; and a tamper-evident audit log with hash-chained, signed entries.
 * **Stack and process:** FastAPI, Python 3.13, SQLAlchemy, Alembic, and MySQL 8.4 in Docker on the backend, with a plain HTML/CSS/JavaScript frontend checked by ESLint, Stylelint, and Vitest. Both repositories run on protected branches, required reviews, 30+ written decision records, Dependabot, and full CI/CD.
+
+### Unbound Stars: 3D Space Sandbox (In Development)
+A modular ship-building, research, and fleet-command game in Godot 4 with C# and .NET 10: about 115k lines with 1,535 tests. Its 3D assets come from an agent workflow (below).
 
 ### Applied Projects
 * **Job Search API (Python, FastAPI, httpx, Docker, AWS):** Team lead of four on an async middleware service on the live Adzuna labor market API that computes salary statistics and extracts trending technical skills from job descriptions. I built the GitHub Actions pipeline: an 80% coverage gate (later raised to 100%) and automated deployment to AWS EC2.
@@ -76,7 +70,7 @@ Contributor to *United War*, a total overhaul mod for Battlezone: Combat Command
 **DevOps & Tools**<br>
 <img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,aws,linux,vscode,visualstudio,obsidian&perline=12" alt="git, github, githubactions, docker, aws, linux, vscode, visualstudio, obsidian">
 
-**Also:** ASP.NET Core · SQL · SQLAlchemy · Alembic · Pydantic · Microsoft Access · Jetpack Compose · Room · Retrofit · raylib · EnTT · JUCE · pybind11 · ANTLR4 · NumPy · SciPy · numba · xUnit · pytest · Playwright · Catch2 · Vitest · CodeQL · clang-tidy · Semgrep · OWASP ZAP · sqlmap · Burp Suite · Wireshark · Claude Code · MCP · Ollama
+**Also:** ASP.NET Core · SQL · SQLAlchemy · Alembic · Pydantic · Microsoft Access · Jetpack Compose · Room · Retrofit · JUCE · pybind11 · ANTLR4 · NumPy · SciPy · numba · xUnit · pytest · Playwright · Vitest · CodeQL · clang-tidy · Semgrep · OWASP ZAP · sqlmap · Burp Suite · Wireshark · Claude Code · MCP · Ollama
 
 ## Operational Philosophy
 Four years as a Marine Corps Operations Chief and Administration Instructor taught me to turn high-level directives into actionable plans under pressure. Coming from military operations and data compliance, I build systems with defense in depth in mind. I treat every codebase like an operation: plan it, gate it, test it, and own it all the way through deployment.
