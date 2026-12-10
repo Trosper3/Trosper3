@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="160" viewBox="0 0 960 160" role="img" aria-labelledby="title">
-  <title id="title">Hi, I'm Michael Trosper. Software Engineer · CS &amp; Software Engineering at Idaho State University · USMC Veteran</title>
+  <title id="title">Hi, I'm Michael Trosper. Software Engineer · USMC Veteran</title>
   <style>
     /* GitHub shows README images through its image proxy, so this stays plain SVG + CSS:
-       no scripts, no web fonts, no external files. The grey is a mid-tone that reads on both
-       GitHub's light and dark themes. The header is static; the only motion on the
+       no scripts, no web fonts, no external files. This base file is grey; the build script
+       writes header-dark.svg and header-light.svg in GitHub's own text colors. The header is static; the only motion on the
        profile is the small technology strip at the bottom. */
     text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
 
@@ -21,5 +21,5 @@
 
   <line class="rule" x1="270" y1="90" x2="690" y2="90"/>
 
-  <text class="sub" x="480" y="128" text-anchor="middle"><tspan class="p1">Software Engineer</tspan><tspan class="p2 dot">  ·  </tspan><tspan class="p3">CS &amp; Software Engineering at Idaho State University</tspan><tspan class="p4 dot">  ·  </tspan><tspan class="p5">USMC Veteran</tspan></text>
+  <text class="sub" x="480" y="128" text-anchor="middle"><tspan class="p1">Software Engineer</tspan><tspan class="p2 dot">  ·  </tspan><tspan class="p5">USMC Veteran</tspan></text>
 </svg>
