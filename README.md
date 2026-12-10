@@ -36,7 +36,11 @@ A secure, multi-company web application for employee scheduling, paired with a s
 * **Stack and process:** FastAPI, Python 3.13, SQLAlchemy, Alembic, and MySQL 8.4 in Docker on the backend, with a plain HTML/CSS/JavaScript frontend checked by ESLint, Stylelint, and Vitest. Both repositories run on protected branches, required reviews, 30+ written decision records, Dependabot, and full CI/CD.
 
 ### Unbound Stars: 3D Space Sandbox (In Development)
-A modular ship-building, research, and fleet-command game in Godot 4 with C# and .NET 10: about 115k lines with 1,535 tests. Its 3D assets come from an agent workflow (below).
+A 3D space sandbox in Godot with C#: modular ship building, research, exploration, and combat, from single fighters up to fleet command. Pre-alpha, with four milestones complete.
+* **Built so far:** cockpit flight; combat with per-part damage, damage types, weapon groups, a combat HUD, and AI pilots; a hangar ship builder and weapon designer with stats, saves, and previews; a seeded universe (deterministic generator, galaxy map, sky, and local star systems); and asteroid fields with mining.
+* **Architecture:** every object is built from components that hold modules, and modules contribute attributes that add up to the whole ship. All content lives in JSON definitions, not code, and ships never know who controls them: the player, AI, and fleet orders all send the same intents. Distant ships and battles collapse into a cheaper simulation tier.
+* **Engineering:** Godot 4.7 (.NET), C#, .NET 10; about 115k lines with 1,535 unit tests and a headless integration suite of 700+ checks. Every pull request builds in Release with analyzers as errors, checks formatting, and runs both suites in CI. 66 written design decisions.
+* **Assets:** its 3D ships and parts come from the agent-driven Blender pipeline described below.
 
 ### Applied Projects
 * **Job Search API (Python, FastAPI, httpx, Docker, AWS):** Team lead of four on an async middleware service on the live Adzuna labor market API that computes salary statistics and extracts trending technical skills from job descriptions. I built the GitHub Actions pipeline: an 80% coverage gate (later raised to 100%) and automated deployment to AWS EC2.
